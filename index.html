@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>IRAQ DUSTGUARD AI</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.css" />
+  <style>
+    html, body {margin: 0; background: linear-gradient(180deg, #0B3D2E 0%, #10B981 100%); min-height: 100vh;}
+    #loading {color: #fff; font-family: system-ui, sans-serif; text-align: center; padding: 30vh 20px 0;}
+  </style>
+</head>
+<body>
+  <div id="root"><div id="loading">⏳ جاري تحميل IRAQ DUSTGUARD AI داخل المتصفح (أول مرة قد تستغرق دقيقة)...</div></div>
+  <script type="module">
+    import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.js";
+
+    // Same app.py as the local version, run with Python in the browser (Pyodide).
+    const files = [
+      "app.py", "train.py",
+      "src/__init__.py", "src/config.py", "src/features.py", "src/predict.py",
+      "src/preprocessing.py", "src/web_model.py",
+      "data/original/iraq_dust_test.csv",
+      "data/validated/iraq_dust_train_validated.csv", "data/validated/iraq_dust_test_validated.csv",
+      "geo/governorates.csv",
+      "reports/metrics.json", "reports/metrics_before.json", "reports/model_before_after.csv",
+      "reports/feature_importance.csv", "reports/holdout_predictions.csv",
+    ];
+    mount(
+      {
+        requirements: ["pandas", "numpy", "scikit-learn", "joblib", "altair", "pydeck"],
+        entrypoint: "app.py",
+        files: Object.fromEntries(files.map((f) => [f, { url: "./" + f }])),
+        streamlitConfig: {
+          "theme.base": "dark",
+          "theme.primaryColor": "#10B981",
+          "theme.backgroundColor": "#0B3D2E",
+          "theme.secondaryBackgroundColor": "#0B3D2E",
+          "theme.textColor": "#FFFFFF",
+          "client.toolbarMode": "minimal",
+        },
+      },
+      document.getElementById("root"),
+    );
+  </script>
+</body>
+</html>

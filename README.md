@@ -1,6 +1,11 @@
 # IRAQ DUSTGUARD AI – Smart Dust Storm Prediction & Climate Resilience System
 
-**🌐 الواجهة التفاعلية أونلاين (Live demo): https://iraq-dustguard-ai.streamlit.app**
+**🌐 الواجهة التفاعلية أونلاين (Live demo): https://abdabd25031-png.github.io/ra/**
+
+> النسخة الأونلاين تشغّل نفس `app.py` داخل المتصفح عبر [stlite](https://github.com/whitphx/stlite) (Python/Pyodide)
+> على GitHub Pages. أول تحميل يأخذ قرابة دقيقة. المتصفح يعيد بناء نفس النموذج على نفس تقسيم التدريب
+> (`src/web_model.py`) بنسخة scikit-learn الخاصة بالمتصفح، لذلك قد تختلف الاحتماليات قليلاً عن النسخة المحلية؛
+> المقاييس المعروضة وملف التسليم هي نتائج `train.py` المحلية.
 
 المسار الأول: تصنيف ثنائي لموجات الغبار في العراق.
 

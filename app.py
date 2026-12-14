@@ -1,5 +1,6 @@
 """IRAQ DUSTGUARD AI - Streamlit front end.  Run: streamlit run app.py"""
 import json
+import sys
 
 import altair as alt
 import pandas as pd
@@ -80,6 +81,9 @@ table.tbl th {color: #D1FAE5; font-weight: 600;}
 
 @st.cache_resource
 def get_model():
+    if sys.platform == "emscripten":  # GitHub Pages build (stlite): refit with the browser's scikit-learn
+        from src.web_model import build_model
+        return build_model()
     return load_model()
 
 
