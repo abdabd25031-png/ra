@@ -1,0 +1,390 @@
+dataset,Record_ID,original_csv_line,column,original_value,new_value,action,reason
+train,IRQ-1440,4,Governorate,بغداد,Baghdad,standardise,Arabic name mapped to canonical English name
+train,IRQ-1248,11,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1325,17,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1185,20,Governorate,ANBAR,Anbar,standardise,Capitalisation inconsistency
+train,IRQ-1141,34,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1056,45,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1474,51,Governorate,DHI QAR,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1003,58,Governorate,نينوى,Nineveh,standardise,Arabic name mapped to canonical English name
+train,IRQ-1342,60,Governorate,Basra ,Basra,standardise,Extra whitespace
+train,IRQ-1250,62,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1319,67,Governorate,بغداد,Baghdad,standardise,Arabic name mapped to canonical English name
+train,IRQ-1034,68,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1012,72,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1105,75,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1019,81,Governorate,الأنبار,Anbar,standardise,Arabic name mapped to canonical English name
+train,IRQ-1133,85,Governorate,بغداد,Baghdad,standardise,Arabic name mapped to canonical English name
+train,IRQ-1278,90,Governorate,البصرة,Basra,standardise,Arabic name mapped to canonical English name
+train,IRQ-1094,92,Governorate,BASRA,Basra,standardise,Capitalisation inconsistency
+train,IRQ-1377,93,Governorate,nineveh,Nineveh,standardise,Capitalisation inconsistency
+train,IRQ-1204,94,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1070,98,Governorate,dhi qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1397,100,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1273,108,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1183,110,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1352,112,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1333,115,Governorate,BAGHDAD,Baghdad,standardise,Capitalisation inconsistency
+train,IRQ-1454,116,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1437,120,Governorate,Baghdad ,Baghdad,standardise,Extra whitespace
+train,IRQ-1396,126,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1500,128,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1434,133,Governorate,بغداد,Baghdad,standardise,Arabic name mapped to canonical English name
+train,IRQ-1155,134,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1455,140,Governorate,baghdad,Baghdad,standardise,Capitalisation inconsistency
+train,IRQ-1018,152,Governorate,basra,Basra,standardise,Capitalisation inconsistency
+train,IRQ-1272,161,Governorate,NINEVEH,Nineveh,standardise,Capitalisation inconsistency
+train,IRQ-1186,167,Governorate,Basra ,Basra,standardise,Extra whitespace
+train,IRQ-1475,169,Governorate,البصرة,Basra,standardise,Arabic name mapped to canonical English name
+train,IRQ-1004,171,Governorate,BASRA,Basra,standardise,Capitalisation inconsistency
+train,IRQ-1061,174,Governorate,Anbar ,Anbar,standardise,Extra whitespace
+train,IRQ-1008,182,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1465,184,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1479,188,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1119,189,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1145,195,Governorate,ANBAR,Anbar,standardise,Capitalisation inconsistency
+train,IRQ-1384,196,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1068,204,Governorate,نينوى,Nineveh,standardise,Arabic name mapped to canonical English name
+train,IRQ-1365,205,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1169,206,Governorate,baghdad,Baghdad,standardise,Capitalisation inconsistency
+train,IRQ-1229,209,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1082,211,Governorate,Basra ,Basra,standardise,Extra whitespace
+train,IRQ-1249,218,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1164,222,Governorate,البصرة,Basra,standardise,Arabic name mapped to canonical English name
+train,IRQ-1246,224,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1262,232,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1281,240,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1140,243,Governorate,DHI QAR,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1374,244,Governorate,نينوى,Nineveh,standardise,Arabic name mapped to canonical English name
+train,IRQ-1490,245,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1151,258,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1391,259,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1199,262,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1148,266,Governorate,BASRA,Basra,standardise,Capitalisation inconsistency
+train,IRQ-1124,269,Governorate,BAGHDAD,Baghdad,standardise,Capitalisation inconsistency
+train,IRQ-1405,274,Governorate,الأنبار,Anbar,standardise,Arabic name mapped to canonical English name
+train,IRQ-1359,276,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1247,280,Governorate,الأنبار,Anbar,standardise,Arabic name mapped to canonical English name
+train,IRQ-1306,282,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1368,283,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1308,284,Governorate,الأنبار,Anbar,standardise,Arabic name mapped to canonical English name
+train,IRQ-1406,285,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1429,290,Governorate,الأنبار,Anbar,standardise,Arabic name mapped to canonical English name
+train,IRQ-1412,294,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1337,295,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1113,303,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1499,311,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1198,315,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1116,318,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1413,322,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1128,324,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1422,326,Governorate,NINEVEH,Nineveh,standardise,Capitalisation inconsistency
+train,IRQ-1045,332,Governorate,ANBAR,Anbar,standardise,Capitalisation inconsistency
+train,IRQ-1066,334,Governorate,basra,Basra,standardise,Capitalisation inconsistency
+train,IRQ-1243,337,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1160,340,Governorate,نينوى,Nineveh,standardise,Arabic name mapped to canonical English name
+train,IRQ-1143,345,Governorate,BASRA,Basra,standardise,Capitalisation inconsistency
+train,IRQ-1409,346,Governorate,ذي قار,Dhi_Qar,standardise,Arabic name mapped to canonical English name
+train,IRQ-1241,351,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1382,352,Governorate,NINEVEH,Nineveh,standardise,Capitalisation inconsistency
+train,IRQ-1389,353,Governorate,نينوى,Nineveh,standardise,Arabic name mapped to canonical English name
+train,IRQ-1179,354,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1447,356,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1257,363,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1227,366,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1438,367,Governorate,NINEVEH,Nineveh,standardise,Capitalisation inconsistency
+train,IRQ-1172,370,Governorate,baghdad,Baghdad,standardise,Capitalisation inconsistency
+train,IRQ-1099,371,Governorate,BAGHDAD,Baghdad,standardise,Capitalisation inconsistency
+train,IRQ-1216,373,Governorate,BAGHDAD,Baghdad,standardise,Capitalisation inconsistency
+train,IRQ-1268,377,Governorate,nineveh,Nineveh,standardise,Capitalisation inconsistency
+train,IRQ-1289,386,Governorate,Anbar ,Anbar,standardise,Extra whitespace
+train,IRQ-1489,393,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1476,396,Governorate,dhi qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1157,400,Governorate,NINEVEH,Nineveh,standardise,Capitalisation inconsistency
+train,IRQ-1472,403,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1217,405,Governorate,الأنبار,Anbar,standardise,Arabic name mapped to canonical English name
+train,IRQ-1442,408,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1208,411,Governorate,Basra ,Basra,standardise,Extra whitespace
+train,IRQ-1296,413,Governorate,BASRA,Basra,standardise,Capitalisation inconsistency
+train,IRQ-1470,417,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1044,423,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1402,425,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1054,430,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1390,431,Governorate,nineveh,Nineveh,standardise,Capitalisation inconsistency
+train,IRQ-1002,432,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1081,437,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1035,439,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1428,442,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1367,443,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1486,446,Governorate,dhi qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1053,447,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1242,450,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1089,453,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1274,455,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1167,456,Governorate,anbar,Anbar,standardise,Capitalisation inconsistency
+train,IRQ-1105,458,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1135,459,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1493,461,Governorate,ANBAR,Anbar,standardise,Capitalisation inconsistency
+train,IRQ-1468,467,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1446,469,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1345,477,Governorate,ANBAR,Anbar,standardise,Capitalisation inconsistency
+train,IRQ-1253,479,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1314,481,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1192,486,Governorate,dhi qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1150,493,Governorate,Anbar ,Anbar,standardise,Extra whitespace
+train,IRQ-1131,494,Governorate,ANBAR,Anbar,standardise,Capitalisation inconsistency
+train,IRQ-1373,498,Governorate,BAGHDAD,Baghdad,standardise,Capitalisation inconsistency
+train,IRQ-1088,499,Governorate,البصرة,Basra,standardise,Arabic name mapped to canonical English name
+train,IRQ-1215,502,Governorate,نينوى,Nineveh,standardise,Arabic name mapped to canonical English name
+train,IRQ-1122,504,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+train,IRQ-1349,511,Governorate,الأنبار,Anbar,standardise,Arabic name mapped to canonical English name
+train,IRQ-1003,58,Temperature_C,210.0,NaN,invalid_to_nan,"Physically impossible: outside [-30.0, 56.7] degC"
+train,IRQ-1127,142,Temperature_C,210.0,NaN,invalid_to_nan,"Physically impossible: outside [-30.0, 56.7] degC"
+train,IRQ-1400,382,Temperature_C,-45.0,NaN,invalid_to_nan,"Physically impossible: outside [-30.0, 56.7] degC"
+train,IRQ-1476,396,Temperature_C,210.0,NaN,invalid_to_nan,"Physically impossible: outside [-30.0, 56.7] degC"
+train,IRQ-1402,425,Temperature_C,210.0,NaN,invalid_to_nan,"Physically impossible: outside [-30.0, 56.7] degC"
+train,IRQ-1274,455,Temperature_C,-45.0,NaN,invalid_to_nan,"Physically impossible: outside [-30.0, 56.7] degC"
+train,IRQ-1464,472,Temperature_C,59.7,NaN,invalid_to_nan,"Physically impossible: outside [-30.0, 56.7] degC"
+train,IRQ-1122,504,Temperature_C,145.0,NaN,invalid_to_nan,"Physically impossible: outside [-30.0, 56.7] degC"
+train,IRQ-1085,15,Humidity_Pct,185.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 100.0] %"
+train,IRQ-1093,215,Humidity_Pct,250.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 100.0] %"
+train,IRQ-1311,288,Humidity_Pct,-10.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 100.0] %"
+train,IRQ-1243,337,Humidity_Pct,185.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 100.0] %"
+train,IRQ-1270,420,Humidity_Pct,250.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 100.0] %"
+train,IRQ-1202,421,Humidity_Pct,250.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 100.0] %"
+train,IRQ-1154,5,Wind_Speed_kmh,620.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 200.0] km/h"
+train,IRQ-1324,31,Wind_Speed_kmh,480.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 200.0] km/h"
+train,IRQ-1410,234,Wind_Speed_kmh,480.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 200.0] km/h"
+train,IRQ-1184,278,Wind_Speed_kmh,480.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 200.0] km/h"
+train,IRQ-1439,293,Wind_Speed_kmh,620.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 200.0] km/h"
+train,IRQ-1495,434,Wind_Speed_kmh,480.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 200.0] km/h"
+train,IRQ-1014,451,Wind_Speed_kmh,620.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 200.0] km/h"
+test,IRQ-1507,8,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1509,10,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1513,14,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1514,15,Governorate,DHI QAR,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1519,20,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1520,21,Governorate,baghdad,Baghdad,standardise,Capitalisation inconsistency
+test,IRQ-1523,24,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1528,29,Governorate,ANBAR,Anbar,standardise,Capitalisation inconsistency
+test,IRQ-1529,30,Governorate,baghdad,Baghdad,standardise,Capitalisation inconsistency
+test,IRQ-1530,31,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1532,33,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1533,34,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1536,37,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1537,38,Governorate,نينوى,Nineveh,standardise,Arabic name mapped to canonical English name
+test,IRQ-1538,39,Governorate,Baghdad ,Baghdad,standardise,Extra whitespace
+test,IRQ-1541,42,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1545,46,Governorate,Basra ,Basra,standardise,Extra whitespace
+test,IRQ-1552,53,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1555,56,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1556,57,Governorate,ANBAR,Anbar,standardise,Capitalisation inconsistency
+test,IRQ-1564,65,Governorate,baghdad,Baghdad,standardise,Capitalisation inconsistency
+test,IRQ-1569,70,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1571,72,Governorate,Basra ,Basra,standardise,Extra whitespace
+test,IRQ-1575,76,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1576,77,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1577,78,Governorate,بغداد,Baghdad,standardise,Arabic name mapped to canonical English name
+test,IRQ-1578,79,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1581,82,Governorate,anbar,Anbar,standardise,Capitalisation inconsistency
+test,IRQ-1582,83,Governorate,DHI QAR,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1595,96,Governorate,Dhi Qar,Dhi_Qar,standardise,Spelling / separator / capitalisation inconsistency
+test,IRQ-1598,99,Governorate,بغداد,Baghdad,standardise,Arabic name mapped to canonical English name
+test,IRQ-1529,30,Temperature_C,145.0,NaN,invalid_to_nan,"Physically impossible: outside [-30.0, 56.7] degC"
+test,IRQ-1544,45,Temperature_C,210.0,NaN,invalid_to_nan,"Physically impossible: outside [-30.0, 56.7] degC"
+test,IRQ-1534,35,Humidity_Pct,-10.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 100.0] %"
+test,IRQ-1576,77,Humidity_Pct,-10.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 100.0] %"
+test,IRQ-1511,12,Wind_Speed_kmh,-15.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 200.0] km/h"
+test,IRQ-1597,98,Wind_Speed_kmh,480.0,NaN,invalid_to_nan,"Physically impossible: outside [0.0, 200.0] km/h"
+train,IRQ-1074,49,<row>,duplicate,removed,drop_duplicate_row,Exact duplicate of CSV line 40 (after governorate standardisation)
+train,IRQ-1156,103,<row>,duplicate,removed,drop_duplicate_row,Exact duplicate of CSV line 44 (after governorate standardisation)
+train,IRQ-1125,104,<row>,duplicate,removed,drop_duplicate_row,Exact duplicate of CSV line 26 (after governorate standardisation)
+train,IRQ-1375,203,<row>,duplicate,removed,drop_duplicate_row,Exact duplicate of CSV line 84 (after governorate standardisation)
+train,IRQ-1395,207,<row>,duplicate,removed,drop_duplicate_row,Exact duplicate of CSV line 150 (after governorate standardisation)
+train,IRQ-1378,270,<row>,duplicate,removed,drop_duplicate_row,Exact duplicate of CSV line 9 (after governorate standardisation)
+train,IRQ-1451,305,<row>,duplicate,removed,drop_duplicate_row,Exact duplicate of CSV line 302 (after governorate standardisation)
+train,IRQ-1010,388,<row>,duplicate,removed,drop_duplicate_row,Exact duplicate of CSV line 35 (after governorate standardisation)
+train,IRQ-1362,416,<row>,duplicate,removed,drop_duplicate_row,Exact duplicate of CSV line 12 (after governorate standardisation)
+train,IRQ-1105,458,<row>,duplicate,removed,drop_duplicate_row,Exact duplicate of CSV line 75 (after governorate standardisation)
+train,IRQ-1069,471,<row>,duplicate,removed,drop_duplicate_row,Exact duplicate of CSV line 43 (after governorate standardisation)
+train,IRQ-1195,505,<row>,duplicate,removed,drop_duplicate_row,Exact duplicate of CSV line 63 (after governorate standardisation)
+train,IRQ-1245,32,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1003,58,Temperature_C,NaN,31.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1173,64,Temperature_C,NaN,41.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1361,91,Temperature_C,NaN,37.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1168,101,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1330,106,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1450,122,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1127,142,Temperature_C,NaN,31.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1372,163,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1027,181,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1465,184,Temperature_C,NaN,38.45,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1038,186,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1350,194,Temperature_C,NaN,41.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1429,290,Temperature_C,NaN,37.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1295,300,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1401,328,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1222,348,Temperature_C,NaN,41.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1101,365,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1400,382,Temperature_C,NaN,31.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1476,396,Temperature_C,NaN,38.45,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1044,423,Temperature_C,NaN,38.45,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1402,425,Temperature_C,NaN,38.45,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1367,443,Temperature_C,NaN,38.45,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1242,450,Temperature_C,NaN,38.45,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1316,452,Temperature_C,NaN,31.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1274,455,Temperature_C,NaN,38.45,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1135,459,Temperature_C,NaN,38.45,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1464,472,Temperature_C,NaN,41.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1122,504,Temperature_C,NaN,38.45,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1248,11,Humidity_Pct,NaN,23.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1085,15,Humidity_Pct,NaN,18.6,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1381,29,Humidity_Pct,NaN,27.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1034,68,Humidity_Pct,NaN,23.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1174,107,Humidity_Pct,NaN,27.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1396,126,Humidity_Pct,NaN,23.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1267,191,Humidity_Pct,NaN,31.85,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1093,215,Humidity_Pct,NaN,31.85,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1124,269,Humidity_Pct,NaN,27.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1098,275,Humidity_Pct,NaN,18.6,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1311,288,Humidity_Pct,NaN,18.6,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1121,319,Humidity_Pct,NaN,31.85,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1243,337,Humidity_Pct,NaN,23.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1029,343,Humidity_Pct,NaN,32.6,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1222,348,Humidity_Pct,NaN,32.6,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1207,358,Humidity_Pct,NaN,27.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1005,362,Humidity_Pct,NaN,27.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1216,373,Humidity_Pct,NaN,27.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1466,407,Humidity_Pct,NaN,18.6,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1270,420,Humidity_Pct,NaN,18.6,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1202,421,Humidity_Pct,NaN,27.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1260,428,Humidity_Pct,NaN,27.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1002,432,Humidity_Pct,NaN,23.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1035,439,Humidity_Pct,NaN,23.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1346,448,Humidity_Pct,NaN,32.6,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1107,509,Humidity_Pct,NaN,18.6,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1154,5,Wind_Speed_kmh,NaN,26.4,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1324,31,Wind_Speed_kmh,NaN,28.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1034,68,Wind_Speed_kmh,NaN,29.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1232,83,Wind_Speed_kmh,NaN,26.4,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1040,86,Wind_Speed_kmh,NaN,28.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1183,110,Wind_Speed_kmh,NaN,29.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1392,114,Wind_Speed_kmh,NaN,28.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1396,126,Wind_Speed_kmh,NaN,29.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1020,127,Wind_Speed_kmh,NaN,28.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1266,136,Wind_Speed_kmh,NaN,21.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1411,139,Wind_Speed_kmh,NaN,28.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1030,178,Wind_Speed_kmh,NaN,23.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1465,184,Wind_Speed_kmh,NaN,29.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1410,234,Wind_Speed_kmh,NaN,23.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1097,271,Wind_Speed_kmh,NaN,26.4,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1184,278,Wind_Speed_kmh,NaN,29.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1406,285,Wind_Speed_kmh,NaN,29.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1439,293,Wind_Speed_kmh,NaN,21.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1233,317,Wind_Speed_kmh,NaN,26.4,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1116,318,Wind_Speed_kmh,NaN,29.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1101,365,Wind_Speed_kmh,NaN,23.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1400,382,Wind_Speed_kmh,NaN,21.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1009,394,Wind_Speed_kmh,NaN,26.4,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1380,402,Wind_Speed_kmh,NaN,28.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1495,434,Wind_Speed_kmh,NaN,28.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1420,436,Wind_Speed_kmh,NaN,21.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1014,451,Wind_Speed_kmh,NaN,23.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1152,495,Wind_Speed_kmh,NaN,23.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1436,512,Wind_Speed_kmh,NaN,21.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1332,33,Pressure_hPa,NaN,1010.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1034,68,Pressure_hPa,NaN,1005.85,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1425,69,Pressure_hPa,NaN,1008.05,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1232,83,Pressure_hPa,NaN,1005.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1174,107,Pressure_hPa,NaN,1008.05,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1454,116,Pressure_hPa,NaN,1005.85,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1181,125,Pressure_hPa,NaN,1006.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1026,135,Pressure_hPa,NaN,1010.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1411,139,Pressure_hPa,NaN,1006.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1114,145,Pressure_hPa,NaN,1010.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1421,156,Pressure_hPa,NaN,1010.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1249,218,Pressure_hPa,NaN,1005.85,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1354,255,Pressure_hPa,NaN,1008.05,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1148,266,Pressure_hPa,NaN,1005.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1315,267,Pressure_hPa,NaN,1010.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1369,309,Pressure_hPa,NaN,1008.05,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1134,330,Pressure_hPa,NaN,1006.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1187,338,Pressure_hPa,NaN,1010.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1052,350,Pressure_hPa,NaN,1010.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1296,413,Pressure_hPa,NaN,1005.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1002,432,Pressure_hPa,NaN,1005.85,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1486,446,Pressure_hPa,NaN,1005.85,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1132,7,NDVI_Index,NaN,0.258,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1326,10,NDVI_Index,NaN,0.343,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1085,15,NDVI_Index,NaN,0.1115,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1399,37,NDVI_Index,NaN,0.343,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1485,38,NDVI_Index,NaN,0.2115,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1056,45,NDVI_Index,NaN,0.164,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1299,47,NDVI_Index,NaN,0.2115,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1094,92,NDVI_Index,NaN,0.2115,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1276,102,NDVI_Index,NaN,0.2115,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1037,241,NDVI_Index,NaN,0.1115,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1323,261,NDVI_Index,NaN,0.2115,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1471,298,NDVI_Index,NaN,0.258,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1179,354,NDVI_Index,NaN,0.164,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1447,356,NDVI_Index,NaN,0.164,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1044,423,NDVI_Index,NaN,0.164,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1106,429,NDVI_Index,NaN,0.258,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1431,440,NDVI_Index,NaN,0.258,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1468,467,NDVI_Index,NaN,0.164,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1277,484,NDVI_Index,NaN,0.343,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1309,492,NDVI_Index,NaN,0.343,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1100,497,NDVI_Index,NaN,0.258,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1189,507,NDVI_Index,NaN,0.2115,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1290,14,PM10_ug_m3,NaN,385.2,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1209,25,PM10_ug_m3,NaN,277.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1226,39,PM10_ug_m3,NaN,277.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1091,52,PM10_ug_m3,NaN,277.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1023,74,PM10_ug_m3,NaN,743.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1133,85,PM10_ug_m3,NaN,277.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1118,113,PM10_ug_m3,NaN,277.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1076,121,PM10_ug_m3,NaN,215.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1043,137,PM10_ug_m3,NaN,277.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1127,142,PM10_ug_m3,NaN,215.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1193,153,PM10_ug_m3,NaN,786.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1067,154,PM10_ug_m3,NaN,277.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1249,218,PM10_ug_m3,NaN,786.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1262,232,PM10_ug_m3,NaN,786.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1410,234,PM10_ug_m3,NaN,277.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1039,260,PM10_ug_m3,NaN,215.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1323,261,PM10_ug_m3,NaN,385.2,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1348,306,PM10_ug_m3,NaN,277.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1201,379,PM10_ug_m3,NaN,385.2,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1136,391,PM10_ug_m3,NaN,743.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1002,432,PM10_ug_m3,NaN,786.5,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+train,IRQ-1103,513,PM10_ug_m3,NaN,743.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1505,6,Temperature_C,NaN,31.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1529,30,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1544,45,Temperature_C,NaN,31.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1557,58,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1563,64,Temperature_C,NaN,35.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1571,72,Temperature_C,NaN,41.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1515,16,Humidity_Pct,NaN,27.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1520,21,Humidity_Pct,NaN,27.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1534,35,Humidity_Pct,NaN,32.6,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1541,42,Humidity_Pct,NaN,23.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1576,77,Humidity_Pct,NaN,23.7,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1577,78,Humidity_Pct,NaN,27.8,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1511,12,Wind_Speed_kmh,NaN,26.4,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1523,24,Wind_Speed_kmh,NaN,29.3,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1577,78,Wind_Speed_kmh,NaN,23.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1591,92,Wind_Speed_kmh,NaN,23.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1597,98,Wind_Speed_kmh,NaN,26.4,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1598,99,Wind_Speed_kmh,NaN,23.9,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1527,28,Pressure_hPa,NaN,1006.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1531,32,Pressure_hPa,NaN,1010.35,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1567,68,Pressure_hPa,NaN,1006.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1576,77,Pressure_hPa,NaN,1005.85,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1506,7,NDVI_Index,NaN,0.258,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1519,20,NDVI_Index,NaN,0.164,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1559,60,NDVI_Index,NaN,0.343,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1587,88,NDVI_Index,NaN,0.258,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1505,6,PM10_ug_m3,NaN,215.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1544,45,PM10_ug_m3,NaN,215.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1580,81,PM10_ug_m3,NaN,743.1,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)
+test,IRQ-1583,84,PM10_ug_m3,NaN,385.2,impute,group_median imputation fitted on cleaned TRAIN only (cleaned file only)

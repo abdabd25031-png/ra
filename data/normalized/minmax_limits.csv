@@ -1,0 +1,7 @@
+column,train_min,train_max
+Temperature_C,17.7,53.3
+Humidity_Pct,8.0,62.1
+Wind_Speed_kmh,5.0,50.3
+Pressure_hPa,992.7,1020.3
+NDVI_Index,0.03,0.481
+PM10_ug_m3,45.5,1143.5
