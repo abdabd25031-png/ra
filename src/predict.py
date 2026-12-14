@@ -1,4 +1,6 @@
 """Prediction with local explanations.  Run: python -m src.predict"""
+import sys
+
 import joblib
 import pandas as pd
 from sklearn.base import clone
@@ -13,6 +15,14 @@ def load_model():
 
 def risk_level(probability):
     return next(label for upper, label in C.RISK_LEVELS if probability < upper)
+
+
+def imputer_values(pipeline):
+    """Values the fitted SimpleImputer inside the pipeline writes into missing numeric cells."""
+    preprocess = pipeline.named_steps["preprocess"]
+    columns = preprocess.transformers_[0][2]
+    statistics = preprocess.named_transformers_["num"].named_steps["impute"].statistics_
+    return {col: float(v) for col, v in zip(columns, statistics)}
 
 
 def predict(input_dict, model=None, top_k=5):
@@ -34,9 +44,11 @@ def predict(input_dict, model=None, top_k=5):
                         "reference": model["reference"][f], "effect": effect,
                         "direction": "يرفع الخطر" if effect > 0 else "يخفض الخطر"})
     factors.sort(key=lambda x: -abs(x["effect"]))
-    invalid = [f for f in C.NUMERIC if pd.isna(cleaned[f])]
+    fills = imputer_values(model["pipeline"])
+    # Missing or physically impossible numeric inputs, with the value actually used instead.
+    imputed = {f: fills[f] for f in C.NUMERIC if pd.isna(cleaned[f])}
     return {"probability": p, "class": int(p >= C.DECISION_THRESHOLD), "risk": risk_level(p),
-            "factors": factors[:top_k], "imputed": invalid,
+            "factors": factors[:top_k], "imputed": imputed,
             "governorate": normalize_governorate(row["Governorate"])}
 
 
@@ -48,9 +60,26 @@ def make_submission():
     proba = pipe.predict_proba(test[C.RAW_FEATURES])[:, 1]
     out = pd.DataFrame({"Record_ID": test["Record_ID"],
                         C.TARGET: (proba >= C.DECISION_THRESHOLD).astype(int)})
-    for name in ("predictions.csv", "submission_track1.csv"):
-        out.to_csv(C.ROOT / name, index=False)
+    for path in C.SUBMISSION_PATHS:
+        out.to_csv(path, index=False)
     return out
+
+
+def check_submission():
+    """Verify the written files against the official (original) test file."""
+    official = pd.read_csv(C.ORIGINAL_TEST_CSV, dtype=str)["Record_ID"].tolist()
+    checks = {}
+    for path in C.SUBMISSION_PATHS:
+        lines = path.read_text(encoding="utf-8").splitlines()
+        cells = [line.split(",") for line in lines[1:]]
+        checks[f"{path.name}: header is Record_ID,Dust_Storm"] = lines[0] == f"Record_ID,{C.TARGET}"
+        checks[f"{path.name}: 101 lines (header + 100 rows)"] = len(lines) == 101
+        checks[f"{path.name}: two columns, no index"] = all(len(c) == 2 for c in cells)
+        checks[f"{path.name}: values are integers 0/1"] = all(c[-1] in ("0", "1") for c in cells)
+        checks[f"{path.name}: same IDs and order as test"] = [c[0] for c in cells] == official
+    first, second = C.SUBMISSION_PATHS
+    checks["both files are byte-identical"] = first.read_bytes() == second.read_bytes()
+    return checks
 
 
 def main():
@@ -71,7 +100,13 @@ def main():
             print(f"    {f['feature']}={f['value']} effect={f['effect']:+.3f} {f['direction']}")
     out = make_submission()
     print(f"submission rows={len(out)} counts={out[C.TARGET].value_counts().to_dict()}")
-    print((C.ROOT / "predictions.csv").read_text().splitlines()[:6])
+    first = C.SUBMISSION_PATHS[0].read_text(encoding="utf-8").splitlines()
+    print(f"first 5 lines of predictions.csv: {first[:5]} | total lines: {len(first)}")
+    checks = check_submission()
+    for name, ok in checks.items():
+        print(f"  [{'PASS' if ok else 'FAIL'}] {name}")
+    if not all(checks.values()):
+        sys.exit(1)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,43 @@
+check,passed,detail
+No duplicate rows in train,True,
+No duplicate Record_IDs in train,True,
+No duplicate observations under different IDs in train,True,
+No physically impossible values (train validated),True,0 violations
+Governorate names canonical (train validated),True,"['Anbar', 'Baghdad', 'Basra', 'Dhi_Qar', 'Nineveh']"
+Numeric dtypes are float (train validated),True,
+No physically impossible values (test validated),True,0 violations
+Governorate names canonical (test validated),True,"['Anbar', 'Baghdad', 'Basra', 'Dhi_Qar', 'Nineveh']"
+Numeric dtypes are float (test validated),True,
+No physically impossible values (train cleaned),True,0 violations
+Governorate names canonical (train cleaned),True,"['Anbar', 'Baghdad', 'Basra', 'Dhi_Qar', 'Nineveh']"
+Numeric dtypes are float (train cleaned),True,
+No physically impossible values (test cleaned),True,0 violations
+Governorate names canonical (test cleaned),True,"['Anbar', 'Baghdad', 'Basra', 'Dhi_Qar', 'Nineveh']"
+Numeric dtypes are float (test cleaned),True,
+No missing feature values (train cleaned),True,0 missing
+No missing feature values (test cleaned),True,0 missing
+Target only contains 0/1 (train),True,
+Target unchanged vs original for every kept row,True,
+Dust_Storm absent from test outputs,True,
+Test Record_IDs and order preserved (validated),True,
+Test Record_IDs and order preserved (cleaned),True,
+Test row count preserved,True,100 rows
+No Record_ID overlap train/test,True,
+No identical observation shared by train and test,True,0 shared
+Record_ID / Date / target excluded from model features,True,
+Output exists: data/validated/iraq_dust_train_validated.csv,True,
+Output exists: data/validated/iraq_dust_test_validated.csv,True,
+Output exists: data/cleaned/iraq_dust_train_cleaned.csv,True,
+Output exists: data/cleaned/iraq_dust_test_cleaned.csv,True,
+Output exists: reports/cleaning_log.csv,True,
+Output exists: reports/before_after_summary.csv,True,
+Output exists: reports/imputation_comparison.csv,True,
+Output exists: reports/figures/01_missing_values_before_after.png,True,
+Output exists: reports/figures/02_duplicates_before_after.png,True,
+Output exists: reports/figures/03_invalid_values_per_column.png,True,
+Output exists: reports/figures/04_distributions_before_after.png,True,
+Output exists: reports/figures/05_boxplots_before_after.png,True,
+Output exists: reports/figures/06_correlation_heatmap_before_after.png,True,
+Output exists: reports/figures/07_target_distribution_before_after.png,True,
+Output exists: reports/figures/08_governorate_standardisation.png,True,
+"Preprocessor fits per CV fold, outputs no NaN, raw==validated test transform",True,11 features

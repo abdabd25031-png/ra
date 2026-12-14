@@ -1,0 +1,7 @@
+fold,train_rows,val_rows,output_features,nan_after_transform,fold_scaler_differs_from_full_data_scaler
+0,400,100,11,0,True
+1,400,100,11,0,True
+2,400,100,11,0,True
+3,400,100,11,0,True
+4,400,100,11,0,True
+raw_vs_validated_test,500,100,11,0,True

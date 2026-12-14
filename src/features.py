@@ -4,21 +4,12 @@ import pandas as pd
 from sklearn.base import BaseEstimator, TransformerMixin
 
 from src.config import NUMERIC, VALID_RANGES
+from src.preprocessing import normalize_governorate
 
-_GOV = {
-    "baghdad": "Baghdad", "بغداد": "Baghdad",
-    "basra": "Basra", "البصرة": "Basra",
-    "anbar": "Anbar", "الأنبار": "Anbar",
-    "nineveh": "Nineveh", "نينوى": "Nineveh",
-    "dhi qar": "Dhi_Qar", "ذي قار": "Dhi_Qar",
-}
-
-
-def normalize_governorate(value):
-    if pd.isna(value):
-        return np.nan
-    text = " ".join(str(value).replace("_", " ").split())
-    return _GOV.get(text.lower(), text)
+TIME_NUMERIC = ["month_sin", "month_cos"]
+CATEGORICAL = ["Governorate", "season"]
+_SEASONS = {12: "winter", 1: "winter", 2: "winter", 3: "spring", 4: "spring", 5: "spring",
+            6: "summer", 7: "summer", 8: "summer", 9: "autumn", 10: "autumn", 11: "autumn"}
 
 
 def clean(df):
@@ -40,10 +31,9 @@ class CleanAndEngineer(BaseEstimator, TransformerMixin):
 
     def transform(self, X):
         out = clean(X)
-        date = pd.to_datetime(out["Date"], errors="coerce")
-        out["month"] = date.dt.month
-        out["day_of_year"] = date.dt.dayofyear
-        out["season"] = date.dt.month.map(
-            {12: "winter", 1: "winter", 2: "winter", 3: "spring", 4: "spring", 5: "spring",
-             6: "summer", 7: "summer", 8: "summer", 9: "autumn", 10: "autumn", 11: "autumn"})
-        return out[["Governorate", "season", "month", "day_of_year"] + NUMERIC]
+        month = pd.to_datetime(out["Date"], errors="coerce").dt.month
+        # Cyclical encoding keeps December next to January.
+        out["month_sin"] = np.sin(2 * np.pi * month / 12)
+        out["month_cos"] = np.cos(2 * np.pi * month / 12)
+        out["season"] = month.map(_SEASONS)
+        return out[CATEGORICAL + TIME_NUMERIC + NUMERIC]

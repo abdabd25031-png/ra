@@ -2,8 +2,11 @@
 base="dark"
 primaryColor="#10B981"
 backgroundColor="#0B3D2E"
-secondaryBackgroundColor="#11604a"
+secondaryBackgroundColor="#0B3D2E"
 textColor="#FFFFFF"
+
+[client]
+toolbarMode="minimal"
 
 [browser]
 gatherUsageStats=false

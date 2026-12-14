@@ -1,5 +1,7 @@
 # IRAQ DUSTGUARD AI – Smart Dust Storm Prediction & Climate Resilience System
 
+**🌐 الواجهة التفاعلية أونلاين (Live demo): https://iraq-dustguard-ai.streamlit.app**
+
 المسار الأول: تصنيف ثنائي لموجات الغبار في العراق.
 
 ## الهدف

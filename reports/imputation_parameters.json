@@ -1,0 +1,54 @@
+{
+  "strategy": "group_median",
+  "governorate_mode": "Baghdad",
+  "global_medians": {
+    "Temperature_C": 37.0,
+    "Humidity_Pct": 26.95,
+    "Wind_Speed_kmh": 25.4,
+    "Pressure_hPa": 1007.0,
+    "NDVI_Index": 0.2135,
+    "PM10_ug_m3": 500.4
+  },
+  "group_medians": {
+    "Anbar": {
+      "Temperature_C": 37.8,
+      "Humidity_Pct": 18.6,
+      "Wind_Speed_kmh": 28.9,
+      "Pressure_hPa": 1006.1,
+      "NDVI_Index": 0.1115,
+      "PM10_ug_m3": 743.1
+    },
+    "Baghdad": {
+      "Temperature_C": 35.35,
+      "Humidity_Pct": 27.8,
+      "Wind_Speed_kmh": 23.9,
+      "Pressure_hPa": 1008.05,
+      "NDVI_Index": 0.258,
+      "PM10_ug_m3": 277.5
+    },
+    "Basra": {
+      "Temperature_C": 41.7,
+      "Humidity_Pct": 32.6,
+      "Wind_Speed_kmh": 26.4,
+      "Pressure_hPa": 1005.5,
+      "NDVI_Index": 0.2115,
+      "PM10_ug_m3": 385.2
+    },
+    "Dhi_Qar": {
+      "Temperature_C": 38.45,
+      "Humidity_Pct": 23.7,
+      "Wind_Speed_kmh": 29.3,
+      "Pressure_hPa": 1005.85,
+      "NDVI_Index": 0.164,
+      "PM10_ug_m3": 786.5
+    },
+    "Nineveh": {
+      "Temperature_C": 31.3,
+      "Humidity_Pct": 31.85,
+      "Wind_Speed_kmh": 21.35,
+      "Pressure_hPa": 1010.35,
+      "NDVI_Index": 0.343,
+      "PM10_ug_m3": 215.1
+    }
+  }
+}
